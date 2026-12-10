@@ -1,0 +1,192 @@
+{
+  "selected_epoch": 38,
+  "checkpoint_sha256": "4154ef4874d94a33048cb1f1602d8315d10cc1f9163b9b1a17e3e5753e6b6b2d",
+  "predictions_sha256": "326fdc34f64ddf214034dbb265c5d99f26bbe2fd8f2f5ba229660f84562e2d91",
+  "images": 1707,
+  "metrics": {
+    "mean": 1.6273224829554185,
+    "median": 1.2231533586309966,
+    "tri": 1.28860479715865,
+    "b25": 0.4191952167404258,
+    "w25": 3.566535100538787
+  },
+  "per_camera": {
+    "Canon550D": {
+      "mean": 1.6273224829554185,
+      "median": 1.2231533586309966,
+      "tri": 1.28860479715865,
+      "b25": 0.4191952167404258,
+      "w25": 3.566535100538787
+    }
+  },
+  "camera_equal_metrics": {
+    "mean": 1.6273224829554185,
+    "median": 1.2231533586309966,
+    "tri": 1.28860479715865,
+    "b25": 0.4191952167404258,
+    "w25": 3.566535100538787
+  },
+  "tcc": {
+    "protocol": "temporal_stability_only",
+    "test_directory": "/home/chen/data/ill/tcc_data/test",
+    "review_manifest": "/home/chen/work/ColorNet/configs/tcc_single_illuminant_review.csv",
+    "review_sha256": "e36084038b862cec9a631f709533e8223fc4b4f98b945eec9ae36720daa6547e",
+    "inputs_stat_sha256": "776e98465f708cc61a258891b7d0ad8086f4e45ccaf747e5001f5c7c6b8fbc2d",
+    "camera_profile": "https://www.dkamera.de/media/videos/smartphones/huawei_mate_20_pro/25_Beispielaufnahmen_Huawei_Mate_20_Pro.dng",
+    "sequences": 27,
+    "frames": 224,
+    "adjacent_pairs": 197,
+    "temporal_stability_deg": {
+      "mean": 0.9674440263467838,
+      "median": 0.815478165017953,
+      "tri": 0.8606883243638305,
+      "b25": 0.4935027928832238,
+      "w25": 1.760976026214086
+    },
+    "angular_variance_deg2": {
+      "mean": 1.8671764311296597,
+      "median": 0.9163607118371175,
+      "tri": 1.202781304093841,
+      "b25": 0.27808616481506027,
+      "w25": 4.993364144043303
+    },
+    "predictions_sha256": "665b977d4440438c3d63f8ae01a8028091e1a8b86df9e6d9cc6401e572dd1305",
+    "per_sequence": {
+      "7": {
+        "frames": 14,
+        "mean_step_deg": 0.8271588281077773,
+        "angular_variance_deg2": 1.1110770013404256
+      },
+      "8": {
+        "frames": 9,
+        "mean_step_deg": 0.815478165017953,
+        "angular_variance_deg2": 0.49204205097889947
+      },
+      "9": {
+        "frames": 6,
+        "mean_step_deg": 0.2107509186730563,
+        "angular_variance_deg2": 0.13484308265938874
+      },
+      "22": {
+        "frames": 10,
+        "mean_step_deg": 2.4259563461776454,
+        "angular_variance_deg2": 5.220959635888996
+      },
+      "25": {
+        "frames": 7,
+        "mean_step_deg": 1.3536731014761252,
+        "angular_variance_deg2": 3.077591529729833
+      },
+      "29": {
+        "frames": 8,
+        "mean_step_deg": 0.6752296543995043,
+        "angular_variance_deg2": 0.8315722820855096
+      },
+      "54": {
+        "frames": 13,
+        "mean_step_deg": 1.1268531175406256,
+        "angular_variance_deg2": 2.6447888417516774
+      },
+      "64": {
+        "frames": 11,
+        "mean_step_deg": 0.7230324609450289,
+        "angular_variance_deg2": 1.086262594033406
+      },
+      "66": {
+        "frames": 8,
+        "mean_step_deg": 0.9481067970979201,
+        "angular_variance_deg2": 2.831559443813833
+      },
+      "72": {
+        "frames": 10,
+        "mean_step_deg": 1.8868862295157218,
+        "angular_variance_deg2": 8.451911556324465
+      },
+      "74": {
+        "frames": 7,
+        "mean_step_deg": 1.6365244063021755,
+        "angular_variance_deg2": 5.901148084455386
+      },
+      "83": {
+        "frames": 7,
+        "mean_step_deg": 0.8450194418907405,
+        "angular_variance_deg2": 0.9163607118371175
+      },
+      "85": {
+        "frames": 12,
+        "mean_step_deg": 0.665032857838299,
+        "angular_variance_deg2": 0.48562389049262783
+      },
+      "92": {
+        "frames": 7,
+        "mean_step_deg": 0.3184613061963022,
+        "angular_variance_deg2": 0.2192445352157626
+      },
+      "97": {
+        "frames": 8,
+        "mean_step_deg": 0.6597533402238228,
+        "angular_variance_deg2": 0.5561151338615012
+      },
+      "101": {
+        "frames": 8,
+        "mean_step_deg": 0.5473855305903272,
+        "angular_variance_deg2": 0.1744483697562897
+      },
+      "103": {
+        "frames": 7,
+        "mean_step_deg": 0.6753675363583099,
+        "angular_variance_deg2": 0.2924299093763521
+      },
+      "123": {
+        "frames": 6,
+        "mean_step_deg": 0.6171891755665722,
+        "angular_variance_deg2": 0.7966273043391193
+      },
+      "124": {
+        "frames": 5,
+        "mean_step_deg": 0.500649323822606,
+        "angular_variance_deg2": 0.46425435757719474
+      },
+      "131": {
+        "frames": 6,
+        "mean_step_deg": 0.6003299551098793,
+        "angular_variance_deg2": 0.2526351043824839
+      },
+      "134": {
+        "frames": 8,
+        "mean_step_deg": 0.8293855919094668,
+        "angular_variance_deg2": 1.219294034632561
+      },
+      "137": {
+        "frames": 7,
+        "mean_step_deg": 1.9129345322048763,
+        "angular_variance_deg2": 6.825589916338932
+      },
+      "143": {
+        "frames": 5,
+        "mean_step_deg": 1.1719546192360843,
+        "angular_variance_deg2": 0.9550113663799025
+      },
+      "154": {
+        "frames": 8,
+        "mean_step_deg": 0.7125947457477817,
+        "angular_variance_deg2": 2.362140495580758
+      },
+      "159": {
+        "frames": 9,
+        "mean_step_deg": 0.6778320325369454,
+        "angular_variance_deg2": 0.4087477947379503
+      },
+      "163": {
+        "frames": 11,
+        "mean_step_deg": 0.8185457482916417,
+        "angular_variance_deg2": 0.5845426751639339
+      },
+      "174": {
+        "frames": 7,
+        "mean_step_deg": 1.9389029485859754,
+        "angular_variance_deg2": 2.116941937766506
+      }
+    }
+  }
+}

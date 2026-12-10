@@ -1,0 +1,180 @@
+{
+  "epoch": 10,
+  "mean": 1.6156398793287163,
+  "selection_score": 2.0523912155562094,
+  "scored_extrapolation_head": false,
+  "excluded": [],
+  "checkpoint_sha256": "94a4c9d750d623bbb9f35af839720d476f0b6d1ab51e8b5aacf581bac2f3744f",
+  "history": [
+    {
+      "epoch": 1,
+      "anchor_epoch": 1,
+      "raw_source_mean": 1.6438405036706158,
+      "selection_source_mean": 1.6438405036706158,
+      "source_crop_variance_deg2": 0.7700070968701864,
+      "selection_score": 2.082590744944107
+    },
+    {
+      "epoch": 2,
+      "anchor_epoch": 1,
+      "raw_source_mean": 1.6445440583616402,
+      "selection_source_mean": 1.646658345292169,
+      "source_crop_variance_deg2": 0.758464039470615,
+      "selection_score": 2.08210754998504
+    },
+    {
+      "epoch": 3,
+      "anchor_epoch": 3,
+      "raw_source_mean": 1.635942607643449,
+      "selection_source_mean": 1.635942607643449,
+      "source_crop_variance_deg2": 0.7673535818267202,
+      "selection_score": 2.073936209716219
+    },
+    {
+      "epoch": 4,
+      "anchor_epoch": 3,
+      "raw_source_mean": 1.637374311302171,
+      "selection_source_mean": 1.6338362765281402,
+      "source_crop_variance_deg2": 0.7600945292419599,
+      "selection_score": 2.0697532781585997
+    },
+    {
+      "epoch": 5,
+      "anchor_epoch": 5,
+      "raw_source_mean": 1.6264981352472596,
+      "selection_source_mean": 1.6264981352472596,
+      "source_crop_variance_deg2": 0.7600740204561172,
+      "selection_score": 2.062409255906081
+    },
+    {
+      "epoch": 6,
+      "anchor_epoch": 6,
+      "raw_source_mean": 1.616833181243079,
+      "selection_source_mean": 1.6189443276701876,
+      "source_crop_variance_deg2": 0.7682101249735653,
+      "selection_score": 2.0571823123809967
+    },
+    {
+      "epoch": 7,
+      "anchor_epoch": 6,
+      "raw_source_mean": 1.6226406743948754,
+      "selection_source_mean": 1.6211422327975569,
+      "source_crop_variance_deg2": 0.7659262849004651,
+      "selection_score": 2.0587283057307757
+    },
+    {
+      "epoch": 8,
+      "anchor_epoch": 6,
+      "raw_source_mean": 1.6270828897596572,
+      "selection_source_mean": 1.616529978044356,
+      "source_crop_variance_deg2": 0.7618459733061271,
+      "selection_score": 2.052948920491326
+    },
+    {
+      "epoch": 9,
+      "anchor_epoch": 6,
+      "raw_source_mean": 1.6285004583977423,
+      "selection_source_mean": 1.6197251226298701,
+      "source_crop_variance_deg2": 0.7606248199039516,
+      "selection_score": 2.0557941595678164
+    },
+    {
+      "epoch": 10,
+      "anchor_epoch": 6,
+      "raw_source_mean": 1.6427628379082164,
+      "selection_source_mean": 1.6156398793287163,
+      "source_crop_variance_deg2": 0.7630069187860034,
+      "selection_score": 2.0523912155562094
+    },
+    {
+      "epoch": 11,
+      "anchor_epoch": 6,
+      "raw_source_mean": 1.63050563993433,
+      "selection_source_mean": 1.616108156823105,
+      "source_crop_variance_deg2": 0.7669751311879537,
+      "selection_score": 2.053993738678672
+    },
+    {
+      "epoch": 12,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6115708955532912,
+      "selection_source_mean": 1.6217272975069483,
+      "source_crop_variance_deg2": 0.7791340715573757,
+      "selection_score": 2.063070155033094
+    },
+    {
+      "epoch": 13,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6244718313101818,
+      "selection_source_mean": 1.6232035458427287,
+      "source_crop_variance_deg2": 0.7740024546589165,
+      "selection_score": 2.0630905923270837
+    },
+    {
+      "epoch": 14,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6285096490794584,
+      "selection_source_mean": 1.6228832597141956,
+      "source_crop_variance_deg2": 0.773651109300296,
+      "selection_score": 2.062670455213421
+    },
+    {
+      "epoch": 15,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6250423885940601,
+      "selection_source_mean": 1.625358010932071,
+      "source_crop_variance_deg2": 0.7671863683631612,
+      "selection_score": 2.0633038889704314
+    },
+    {
+      "epoch": 16,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6201822664472814,
+      "selection_source_mean": 1.6246786197745493,
+      "source_crop_variance_deg2": 0.7677704242691219,
+      "selection_score": 2.062791169317792
+    },
+    {
+      "epoch": 17,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6291566734430702,
+      "selection_source_mean": 1.6246197406555918,
+      "source_crop_variance_deg2": 0.7662674283585618,
+      "selection_score": 2.062303253127378
+    },
+    {
+      "epoch": 18,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6257060570282278,
+      "selection_source_mean": 1.624206173569247,
+      "source_crop_variance_deg2": 0.7727809866487816,
+      "selection_score": 2.0637459859437297
+    },
+    {
+      "epoch": 19,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.6183953411161447,
+      "selection_source_mean": 1.6237099352115194,
+      "source_crop_variance_deg2": 0.7769514019074599,
+      "selection_score": 2.0644341692591435
+    },
+    {
+      "epoch": 20,
+      "anchor_epoch": 12,
+      "raw_source_mean": 1.619499161769293,
+      "selection_source_mean": 1.6227273859545441,
+      "source_crop_variance_deg2": 0.7698751800459714,
+      "selection_score": 2.0614400424980874
+    }
+  ],
+  "model_soup": {
+    "members": [
+      "/home/chen/work/ColorNet/runs/tiny_nus8_d2_micro_e3_born_again_v46_lt30m_seed42",
+      "/home/chen/work/ColorNet/runs/tiny_nus8_d2_micro_e3_born_again_v71_lt30m_seed42"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ]
+  }
+}

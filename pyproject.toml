@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "picocc"
+version = "1.0.0"
+description = "PicoCC: Teacher-Free Ultra-Lightweight Cross-Camera Color Constancy via Low-Entropy Self-Anchoring and Mean-Teacher Self-Ensembling"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "torch>=2.4",
+    "torchvision",
+    "opencv-python",
+    "colour-science",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+colornet = "colornet.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["picocc*", "colornet*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"colornet.vendor" = ["ccmnet_native/*.json", "ccmnet_native/*.md", "ccmnet_native/src/*.py", "ccmnet_native/src/ccmnet/*.py"]
+"colornet.hybridcc" = ["UPSTREAM.md"]

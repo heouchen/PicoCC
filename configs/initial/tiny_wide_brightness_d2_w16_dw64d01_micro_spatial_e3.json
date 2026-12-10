@@ -1,0 +1,9 @@
+{
+  "checkpoint": "tiny_wide_brightness_d2_w16_dw64d01_micro_spatial_e3.pth",
+  "sha256": "2515954f1a8683702da636ffa60cb9a114c8f9fbdeac6c4f0cc9a926adc638d5",
+  "seed": 42,
+  "trained": false,
+  "parameters": 38286,
+  "deployed_parameters": 38142,
+  "backbone_tensors_loaded": 58
+}

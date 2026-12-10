@@ -1,0 +1,9 @@
+{
+  "sha256": "558b41f4ae6425e45353ac44d74ca9e1b019cca4169605a3b3214ec3ad0e9c8d",
+  "seed": 42,
+  "trained": false,
+  "parameters": 25713,
+  "source": "/home/chen/work/CCMNetv3/results/paper_runs/tiny_wide_brightness_seed42_20261026_v1/initial/width16.pth",
+  "source_sha256": "0c6591d26baaee706819a030338f306941ed69edc7793928177401fea1dee278",
+  "new_input": "power6_brightness_zero_initialized"
+}

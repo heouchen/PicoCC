@@ -1,0 +1,12 @@
+{
+  "official_commit": "2c388a212dd7818501f34c5857c010b646fa4356",
+  "original_root": "results/paper_runs/released_pipeline_matched_source_v2_20261017/official",
+  "byte_identical": true,
+  "sha256": {
+    "src/ops.py": "95680e66794eae375b487acddf2a04dc3265699244a4a15585058afc4a4056ce",
+    "src/diff_hist.py": "94ceaf8490242ebfa9e9eed30daa1d87dcfa6339bc10a1bb159b0f7a4d4f4cbc",
+    "src/ccmnet/layers.py": "b0b40fedb4841f77aed4c371ad577cd85200820b4bec18cb2e4c70846799b7bf",
+    "src/ccmnet/ccmnet.py": "7901d95d5f08a72cecc1a92cbc7ec9a6dfdab76a51acacf0b9981b30a2295629",
+    "src/dataset.py": "2ebcc1b5e97f9d53cbe0d6ab12d1b4498278c1494af3f19b695879d07443b356"
+  }
+}

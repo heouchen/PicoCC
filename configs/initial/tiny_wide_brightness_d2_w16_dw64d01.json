@@ -1,0 +1,9 @@
+{
+  "checkpoint": "tiny_wide_brightness_d2_w16_dw64d01.pth",
+  "sha256": "43e54dcf563cfca262b95345a5c678bb228aff0ef01f1c323aad32f8072ca90f",
+  "seed": 42,
+  "trained": false,
+  "parameters": 15313,
+  "deployed_parameters": 15169,
+  "new_input": "power6_brightness_zero_initialized"
+}

@@ -1,0 +1,23 @@
+{
+  "tiny_d2_micro_e3_born_again_v72_lt30m": {
+    "deployed_params": 38142,
+    "total_flops_M": 28.72,
+    "total_macs_M": 14.36,
+    "hist_flops_M": 10.06,
+    "spatial_flops_M": 18.66
+  },
+  "tiny_d2_micro_e3_born_again_v31_lt100m": {
+    "deployed_params": 38142,
+    "total_flops_M": 98.77,
+    "total_macs_M": 49.39,
+    "hist_flops_M": 40.24,
+    "spatial_flops_M": 58.53
+  },
+  "tiny_d2_micro_e3_born_again_v9_mt": {
+    "deployed_params": 48542,
+    "total_flops_M": 201.93,
+    "total_macs_M": 100.96,
+    "hist_flops_M": 102.04,
+    "spatial_flops_M": 99.89
+  }
+}

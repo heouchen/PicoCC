@@ -1,0 +1,330 @@
+{
+  "epoch": 40,
+  "mean": 1.5300257278114882,
+  "selection_score": 1.986980116399235,
+  "scored_extrapolation_head": false,
+  "excluded": [],
+  "checkpoint_sha256": "c9dbf17bdd37a203ab50edb10c97964c95ffc241f3441f610957d5eba97a53cc",
+  "history": [
+    {
+      "epoch": 1,
+      "anchor_epoch": 1,
+      "raw_source_mean": 2.0984552755191466,
+      "selection_source_mean": 2.0984552755191466,
+      "source_crop_variance_deg2": 1.3886088385897228,
+      "selection_score": 2.6876515158732674
+    },
+    {
+      "epoch": 2,
+      "anchor_epoch": 2,
+      "raw_source_mean": 2.000676838244639,
+      "selection_source_mean": 2.000676838244639,
+      "source_crop_variance_deg2": 1.305424715346285,
+      "selection_score": 2.5719527600517558
+    },
+    {
+      "epoch": 3,
+      "anchor_epoch": 3,
+      "raw_source_mean": 1.8600502958271554,
+      "selection_source_mean": 1.8600502958271554,
+      "source_crop_variance_deg2": 1.2337704169414614,
+      "selection_score": 2.415426388430506
+    },
+    {
+      "epoch": 4,
+      "anchor_epoch": 4,
+      "raw_source_mean": 1.7731394528371325,
+      "selection_source_mean": 1.7731394528371325,
+      "source_crop_variance_deg2": 1.1832917209729643,
+      "selection_score": 2.3170355184997193
+    },
+    {
+      "epoch": 5,
+      "anchor_epoch": 5,
+      "raw_source_mean": 1.7496181682623309,
+      "selection_source_mean": 1.7496181682623309,
+      "source_crop_variance_deg2": 1.1553085936829721,
+      "selection_score": 2.2870445803605297
+    },
+    {
+      "epoch": 6,
+      "anchor_epoch": 6,
+      "raw_source_mean": 1.7426185878742726,
+      "selection_source_mean": 1.7426185878742726,
+      "source_crop_variance_deg2": 0.8838133333850975,
+      "selection_score": 2.2126753220524717
+    },
+    {
+      "epoch": 7,
+      "anchor_epoch": 7,
+      "raw_source_mean": 1.7161491670166846,
+      "selection_source_mean": 1.7161491670166846,
+      "source_crop_variance_deg2": 1.048125767715673,
+      "selection_score": 2.228039235223637
+    },
+    {
+      "epoch": 8,
+      "anchor_epoch": 8,
+      "raw_source_mean": 1.629933786654935,
+      "selection_source_mean": 1.629933786654935,
+      "source_crop_variance_deg2": 0.998688125020157,
+      "selection_score": 2.1296057102758637
+    },
+    {
+      "epoch": 9,
+      "anchor_epoch": 8,
+      "raw_source_mean": 1.753041014772434,
+      "selection_source_mean": 1.6339234417104744,
+      "source_crop_variance_deg2": 0.9814816826209162,
+      "selection_score": 2.1292722285821384
+    },
+    {
+      "epoch": 10,
+      "anchor_epoch": 8,
+      "raw_source_mean": 1.680496346269661,
+      "selection_source_mean": 1.6166574106798426,
+      "source_crop_variance_deg2": 0.9370537297285597,
+      "selection_score": 2.1006650887513167
+    },
+    {
+      "epoch": 11,
+      "anchor_epoch": 11,
+      "raw_source_mean": 1.5741418661532975,
+      "selection_source_mean": 1.5741418661532975,
+      "source_crop_variance_deg2": 0.8607907027101556,
+      "selection_score": 2.038035901119839
+    },
+    {
+      "epoch": 12,
+      "anchor_epoch": 11,
+      "raw_source_mean": 1.6246932897535937,
+      "selection_source_mean": 1.5962056911389464,
+      "source_crop_variance_deg2": 0.8672726498143494,
+      "selection_score": 2.061843063407955
+    },
+    {
+      "epoch": 13,
+      "anchor_epoch": 11,
+      "raw_source_mean": 1.802523251526086,
+      "selection_source_mean": 1.658377956828985,
+      "source_crop_variance_deg2": 0.8894470560473998,
+      "selection_score": 2.12993046081115
+    },
+    {
+      "epoch": 14,
+      "anchor_epoch": 14,
+      "raw_source_mean": 1.5718263121731912,
+      "selection_source_mean": 1.5718263121731912,
+      "source_crop_variance_deg2": 0.8770300040756615,
+      "selection_score": 2.0400757126201277
+    },
+    {
+      "epoch": 15,
+      "anchor_epoch": 14,
+      "raw_source_mean": 1.6320013434250522,
+      "selection_source_mean": 1.589312694909351,
+      "source_crop_variance_deg2": 0.9130223717537189,
+      "selection_score": 2.0670737156492494
+    },
+    {
+      "epoch": 16,
+      "anchor_epoch": 14,
+      "raw_source_mean": 1.6851371236044073,
+      "selection_source_mean": 1.5873327689070975,
+      "source_crop_variance_deg2": 0.9140515372415436,
+      "selection_score": 2.0653629816660675
+    },
+    {
+      "epoch": 17,
+      "anchor_epoch": 14,
+      "raw_source_mean": 1.6725899960132193,
+      "selection_source_mean": 1.5961625999305555,
+      "source_crop_variance_deg2": 0.8997150921062171,
+      "selection_score": 2.070429163190664
+    },
+    {
+      "epoch": 18,
+      "anchor_epoch": 18,
+      "raw_source_mean": 1.5628028651247141,
+      "selection_source_mean": 1.5632847547416195,
+      "source_crop_variance_deg2": 0.8762334076988468,
+      "selection_score": 2.0313214540769513
+    },
+    {
+      "epoch": 19,
+      "anchor_epoch": 18,
+      "raw_source_mean": 1.604789291022439,
+      "selection_source_mean": 1.559481272647824,
+      "source_crop_variance_deg2": 0.8624762038784128,
+      "selection_score": 2.0238292574282073
+    },
+    {
+      "epoch": 20,
+      "anchor_epoch": 18,
+      "raw_source_mean": 1.6036250503209069,
+      "selection_source_mean": 1.5616098358466135,
+      "source_crop_variance_deg2": 0.8539999574631452,
+      "selection_score": 2.0236704264251504
+    },
+    {
+      "epoch": 21,
+      "anchor_epoch": 18,
+      "raw_source_mean": 1.6821498515522257,
+      "selection_source_mean": 1.572006145472424,
+      "source_crop_variance_deg2": 0.8457740023346905,
+      "selection_score": 2.03183600594657
+    },
+    {
+      "epoch": 22,
+      "anchor_epoch": 18,
+      "raw_source_mean": 1.6297681780692261,
+      "selection_source_mean": 1.5730684901335263,
+      "source_crop_variance_deg2": 0.8441029793640815,
+      "selection_score": 2.0324438756746113
+    },
+    {
+      "epoch": 23,
+      "anchor_epoch": 18,
+      "raw_source_mean": 1.598033129861188,
+      "selection_source_mean": 1.5694785726032672,
+      "source_crop_variance_deg2": 0.8456649193182383,
+      "selection_score": 2.029278779029449
+    },
+    {
+      "epoch": 24,
+      "anchor_epoch": 18,
+      "raw_source_mean": 1.5651135905802906,
+      "selection_source_mean": 1.5616811731130913,
+      "source_crop_variance_deg2": 0.8323456427673207,
+      "selection_score": 2.0178460673035916
+    },
+    {
+      "epoch": 25,
+      "anchor_epoch": 25,
+      "raw_source_mean": 1.5447147831479486,
+      "selection_source_mean": 1.5675400250989318,
+      "source_crop_variance_deg2": 0.7866903935670361,
+      "selection_score": 2.0110178694065803
+    },
+    {
+      "epoch": 26,
+      "anchor_epoch": 25,
+      "raw_source_mean": 1.5816104031859273,
+      "selection_source_mean": 1.5703623111100131,
+      "source_crop_variance_deg2": 0.7832177050992684,
+      "selection_score": 2.0128602503987936
+    },
+    {
+      "epoch": 27,
+      "anchor_epoch": 25,
+      "raw_source_mean": 1.5773916492110758,
+      "selection_source_mean": 1.5698149984323306,
+      "source_crop_variance_deg2": 0.7840885952054741,
+      "selection_score": 2.0125588846706033
+    },
+    {
+      "epoch": 28,
+      "anchor_epoch": 25,
+      "raw_source_mean": 1.5791558787031152,
+      "selection_source_mean": 1.5709670126005306,
+      "source_crop_variance_deg2": 0.7837438623593602,
+      "selection_score": 2.0136135596217857
+    },
+    {
+      "epoch": 29,
+      "anchor_epoch": 29,
+      "raw_source_mean": 1.5351925077887305,
+      "selection_source_mean": 1.5421529688034874,
+      "source_crop_variance_deg2": 0.8035688478840853,
+      "selection_score": 1.9903629775839935
+    },
+    {
+      "epoch": 30,
+      "anchor_epoch": 29,
+      "raw_source_mean": 1.5514256029213123,
+      "selection_source_mean": 1.5421218269918466,
+      "source_crop_variance_deg2": 0.8036087976943959,
+      "selection_score": 1.9903429771215555
+    },
+    {
+      "epoch": 31,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5251991040993702,
+      "selection_source_mean": 1.5339624120997954,
+      "source_crop_variance_deg2": 0.8391449807650707,
+      "selection_score": 1.9919866965992832
+    },
+    {
+      "epoch": 32,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5850512922747853,
+      "selection_source_mean": 1.5314540047049936,
+      "source_crop_variance_deg2": 0.8309778324079578,
+      "selection_score": 1.9872439323054063
+    },
+    {
+      "epoch": 33,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5555124164373015,
+      "selection_source_mean": 1.5341333226565155,
+      "source_crop_variance_deg2": 0.8340996803557392,
+      "selection_score": 1.9907786117912385
+    },
+    {
+      "epoch": 34,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5730662563796007,
+      "selection_source_mean": 1.535006453228051,
+      "source_crop_variance_deg2": 0.8323276450990125,
+      "selection_score": 1.9911664156039188
+    },
+    {
+      "epoch": 35,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5574665206048985,
+      "selection_source_mean": 1.5327846891982178,
+      "source_crop_variance_deg2": 0.8483006732002403,
+      "selection_score": 1.9933008868504394
+    },
+    {
+      "epoch": 36,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5269759560103726,
+      "selection_source_mean": 1.5329890710762117,
+      "source_crop_variance_deg2": 0.8429212789485699,
+      "selection_score": 1.9920427931362148
+    },
+    {
+      "epoch": 37,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5679496319905357,
+      "selection_source_mean": 1.5313365282187283,
+      "source_crop_variance_deg2": 0.8409239740660299,
+      "selection_score": 1.9898460630339898
+    },
+    {
+      "epoch": 38,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5512415689610528,
+      "selection_source_mean": 1.5299050037908577,
+      "source_crop_variance_deg2": 0.8445056458979604,
+      "selection_score": 1.9893899453009034
+    },
+    {
+      "epoch": 39,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.5485568052564056,
+      "selection_source_mean": 1.5331514426785788,
+      "source_crop_variance_deg2": 0.848937976380616,
+      "selection_score": 1.9938405939456278
+    },
+    {
+      "epoch": 40,
+      "anchor_epoch": 31,
+      "raw_source_mean": 1.556575880416328,
+      "selection_source_mean": 1.5300257278114882,
+      "source_crop_variance_deg2": 0.8352292529984062,
+      "selection_score": 1.986980116399235
+    }
+  ]
+}

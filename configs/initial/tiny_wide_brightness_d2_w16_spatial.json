@@ -1,0 +1,10 @@
+{
+  "checkpoint": "tiny_wide_brightness_d2_w16_spatial.pth",
+  "sha256": "e14e696895d9d4178af51afc19ada865f82f5810d5790b98af1484179474ca1e",
+  "seed": 42,
+  "trained": false,
+  "deployed_parameters": 252966,
+  "backbone_tensors_loaded": 124,
+  "spatial_dim": 64,
+  "spatial_exit_layer": 6
+}
