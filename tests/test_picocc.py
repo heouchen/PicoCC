@@ -1,32 +1,24 @@
-"""Smoke tests verifying migrated PicoCC-Micro (38,142 params, 28.72M FLOPs) and PicoCC-Full (252,966) checkpoints."""
+"""Smoke tests verifying pre-trained PicoCC (38,142 params, 28.72M FLOPs) checkpoints."""
 
-import pytest
 import torch
 from torch.utils.flop_counter import FlopCounterMode
 
 from picocc import load_picocc_model
 
 
-@pytest.mark.parametrize(
-    "variant,expected_params",
-    [
-        ("picocc_micro", 38142),
-        ("picocc_full", 252966),
-    ],
-)
-def test_migrated_checkpoints_load_with_exact_param_count(variant, expected_params):
+def test_checkpoints_load_with_exact_param_count():
     for task in ("cube_plus", "nus8", "gehler_shi"):
-        runner = load_picocc_model(variant=variant, task=task)
-        assert runner.num_parameters == expected_params
+        runner = load_picocc_model(task=task)
+        assert runner.num_parameters == 38142
         assert (runner.checkpoint_dir / "predictions.csv").exists()
         assert (runner.checkpoint_dir / "result.json").exists()
 
 
-def test_picocc_micro_flops_under_30m():
+def test_picocc_flops_under_30m():
     from colornet.models import build_model
     from colornet.models.tiny_compression import compress_duplicate_edge
 
-    runner = load_picocc_model(variant="picocc_micro", task="cube_plus")
+    runner = load_picocc_model(task="cube_plus")
     m = compress_duplicate_edge(build_model("tinyunet", device="cpu", **runner.config.model_kwargs)).eval()
     N = torch.zeros(1, 5, 64, 64)
     mN = torch.zeros(1, 1, 8, 64, 64)

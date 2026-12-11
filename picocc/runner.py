@@ -1,4 +1,4 @@
-"""Clean inference wrapper for pre-trained PicoCC-Micro (38.1K, 28.72M FLOPs) and PicoCC-Full (253K) checkpoints."""
+"""Clean inference wrapper for pre-trained PicoCC (38.1K params, 28.72M FLOPs) checkpoints."""
 
 from dataclasses import dataclass
 from pathlib import Path
@@ -20,7 +20,6 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 @dataclass
 class PicoCCModel:
-    variant: str
     task: str
     config: Config
     model: torch.nn.Module
@@ -79,22 +78,18 @@ class PicoCCModel:
 
 
 def load_picocc_model(
-    variant: str = "picocc_micro",
     task: str = "cube_plus",
     root: Path = REPO_ROOT,
 ) -> PicoCCModel:
-    """Load a migrated PicoCC checkpoint (`picocc_micro` 38.1K / 28.72M FLOPs or `picocc_full` 253K)."""
-    if variant not in ("picocc_micro", "picocc_full"):
-        raise ValueError(f"Unsupported variant '{variant}'. Choose 'picocc_micro' or 'picocc_full'.")
+    """Load a pre-trained PicoCC checkpoint (38.1K params / 28.72M FLOPs)."""
     if task not in ("cube_plus", "nus8", "gehler_shi"):
         raise ValueError(f"Unsupported task '{task}'. Choose 'cube_plus', 'nus8', or 'gehler_shi'.")
-    cfg_path = root / "configs" / f"{variant}_{task}.json"
-    ckpt_dir = root / "models" / variant / task
+    cfg_path = root / "configs" / f"picocc_{task}.json"
+    ckpt_dir = root / "models" / "picocc" / task
     cfg = Config.load(cfg_path)
     _, model, compact = selected_model(cfg, ckpt_dir)
     model.eval()
     return PicoCCModel(
-        variant=variant,
         task=task,
         config=cfg,
         model=model,

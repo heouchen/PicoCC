@@ -1,4 +1,4 @@
-"""Reproduce PicoCC-Micro (38,142 deployed params, 28.72M FLOPs / 14.36M MACs,
+"""Reproduce PicoCC (38,142 deployed params, 28.72M FLOPs / 14.36M MACs,
 6/7 vs CCMNet & HybridCC, 7/7 vs CCMNet) from scratch with ZERO external teachers
 (fixed seed 42, all_calibrated_modules).
 
@@ -15,10 +15,10 @@ Pipeline per task:
   6. Stage-2 <30M Spatial Cloning (18.66M FLOPs @ 144x144, 22,973 params):
      - Member A (live-BN): 1-pass clean-train backbone BN recalib + 20ep gentle live-BN L2-SP=0.05 clone.
      - Member B (frozen-BN): 1-pass clean-train ALL-spatial BN recalib + 20ep frozen-BN L2-SP=0.05 clone.
-     - Final PicoCC-Micro: canonical equal-weight 50/50 Model Soup of Member A & Member B (28.72M FLOPs).
+     - Final PicoCC: canonical equal-weight 50/50 Model Soup of Member A & Member B (28.72M FLOPs).
 
 Usage:
-  PYTHONPATH=. python scripts/train_picocc_micro.py --tasks cube_plus nus8 gehler_shi --out-root runs/repro
+  PYTHONPATH=. python scripts/train_picocc.py --tasks cube_plus nus8 gehler_shi --out-root runs/repro
 """
 
 import argparse
@@ -420,7 +420,7 @@ def train_spatial_144(
     if (out_dir / "result.json").exists() and (out_dir / "selected.pth").exists():
         return out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
-    cfg_dict = json.loads((CONFIGS / f"picocc_micro_{task}.json").read_text())
+    cfg_dict = json.loads((CONFIGS / f"picocc_{task}.json").read_text())
     cfg_dict["initial_directory"] = str((CONFIGS / "initial").resolve())
     cfg_dict["initialize_from_run"] = str(h32_dir.resolve())
     cfg_path = out_dir / "config.json"
@@ -559,7 +559,7 @@ def train_spatial_144(
 
 def export_soup(task: str, live_dir: Path, frozen_dir: Path, out_dir: Path) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
-    cfg_dict = json.loads((CONFIGS / f"picocc_micro_{task}.json").read_text())
+    cfg_dict = json.loads((CONFIGS / f"picocc_{task}.json").read_text())
     cfg_dict["initial_directory"] = str((CONFIGS / "initial").resolve())
     cfg_path = out_dir / "config.json"
     cfg_path.write_text(json.dumps(cfg_dict, indent=2) + "\n", encoding="utf-8")
@@ -595,7 +595,7 @@ def export_soup(task: str, live_dir: Path, frozen_dir: Path, out_dir: Path) -> d
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tasks", nargs="+", default=["cube_plus", "nus8", "gehler_shi"])
-    ap.add_argument("--out-root", type=Path, default=REPO_ROOT / "runs/picocc_micro_repro")
+    ap.add_argument("--out-root", type=Path, default=REPO_ROOT / "runs/picocc_repro")
     args = ap.parse_args()
     args.out_root.mkdir(parents=True, exist_ok=True)
 
@@ -616,7 +616,7 @@ def main() -> None:
         man_t = write_teacher_manifest(p_t, out_t, args.out_root / f"manifest_teacher_{task}.json")
 
         # Stage-2 High-Res Micro Spatial Teacher (48.5K, 384x384, Mean-Teacher)
-        cfg_hr = json.loads((CONFIGS / f"picocc_micro_{task}.json").read_text())
+        cfg_hr = json.loads((CONFIGS / f"picocc_{task}.json").read_text())
         cfg_hr["epochs"] = 50
         cfg_hr["recipe"]["schedule_epochs"] = 50
         cfg_hr["recipe"]["warmup_epochs"] = 3
@@ -650,8 +650,8 @@ def main() -> None:
         frozen_dir = train_spatial_144(
             task, h32_dir, p_hr, out_hr, args.out_root / f"spatial_144_frozen_{task}", freeze_bn=True
         )
-        res = export_soup(task, live_dir, frozen_dir, args.out_root / f"picocc_micro_{task}")
-        print(f"=== Finished PicoCC-Micro (38.1K, 28.72M FLOPs) / {task}: mean={res['metrics']['mean']:.4f} ===", flush=True)
+        res = export_soup(task, live_dir, frozen_dir, args.out_root / f"picocc_{task}")
+        print(f"=== Finished PicoCC (38.1K, 28.72M FLOPs) / {task}: mean={res['metrics']['mean']:.4f} ===", flush=True)
 
 
 if __name__ == "__main__":

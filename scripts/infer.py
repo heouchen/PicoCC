@@ -1,8 +1,8 @@
-"""Direct inference CLI for migrated PicoCC-Micro (38,142 params, 28.72M FLOPs) and PicoCC-Full (252,966 params).
+"""Direct inference CLI for PicoCC (38,142 params, 28.72M FLOPs).
 
 Examples:
-  python scripts/infer.py --variant picocc_micro --task cube_plus --tcc --verify
-  python scripts/infer.py --variant all --task all --tcc --verify
+  python scripts/infer.py --task cube_plus --tcc --verify
+  python scripts/infer.py --task all --tcc --verify
 """
 
 import argparse
@@ -24,11 +24,11 @@ def read_saved_predictions(csv_path: Path) -> tuple[list[str], np.ndarray]:
     return paths, np.asarray(vals, dtype=np.float64)
 
 
-def run_one(variant: str, task: str, *, run_tcc: bool, verify: bool) -> None:
-    runner = load_picocc_model(variant, task, root=REPO_ROOT)
+def run_one(task: str, *, run_tcc: bool, verify: bool) -> None:
+    runner = load_picocc_model(task, root=REPO_ROOT)
     preds, stat = runner.evaluate_holdout()
     msg = (
-        f"[{variant:12s} | {task:10s} | {runner.num_parameters:,} params] "
+        f"[PicoCC | {task:10s} | {runner.num_parameters:,} params] "
         f"mean={stat['mean']:.4f}° med={stat['median']:.4f}° tri={stat['tri']:.4f}° "
         f"b25={stat['b25']:.4f}° w25={stat['w25']:.4f}°"
     )
@@ -66,18 +66,15 @@ def run_one(variant: str, task: str, *, run_tcc: bool, verify: bool) -> None:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Direct inference for PicoCC models.")
-    ap.add_argument("--variant", choices=["picocc_micro", "picocc_full", "all"], default="picocc_micro")
+    ap = argparse.ArgumentParser(description="Direct inference for PicoCC.")
     ap.add_argument("--task", choices=["cube_plus", "nus8", "gehler_shi", "all"], default="cube_plus")
     ap.add_argument("--tcc", action="store_true", help="Also run TCC temporal-stability-only inference (cube_plus).")
     ap.add_argument("--verify", action="store_true", help="Compare live inference against archived predictions.csv.")
     args = ap.parse_args()
 
-    variants = ["picocc_micro", "picocc_full"] if args.variant == "all" else [args.variant]
     tasks = ["cube_plus", "nus8", "gehler_shi"] if args.task == "all" else [args.task]
-    for v in variants:
-        for t in tasks:
-            run_one(v, t, run_tcc=args.tcc, verify=args.verify)
+    for t in tasks:
+        run_one(t, run_tcc=args.tcc, verify=args.verify)
 
 
 if __name__ == "__main__":

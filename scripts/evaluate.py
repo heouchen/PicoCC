@@ -37,32 +37,31 @@ def count_ckpt_params(ckpt_path: Path) -> int:
 
 
 def main() -> None:
-    print("| Variant | Params | Cube+ (°) | NUS-8 (°) | Shi-Gehler (°) | CMS-Δu'v' (×10³) | TCC Var (°²) | TCC Step (°) |")
+    print("| Model | Params | Cube+ (°) | NUS-8 (°) | Shi-Gehler (°) | CMS-Δu'v' (×10³) | TCC Var (°²) | TCC Step (°) |")
     print("| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |")
-    for variant in ("picocc_micro", "picocc_full"):
-        res_cube = json.loads((REPO_ROOT / f"models/{variant}/cube_plus/result.json").read_text())
-        res_nus = json.loads((REPO_ROOT / f"models/{variant}/nus8/result.json").read_text())
-        res_gs = json.loads((REPO_ROOT / f"models/{variant}/gehler_shi/result.json").read_text())
-        cfg_nus = json.loads((REPO_ROOT / f"configs/{variant}_nus8.json").read_text())
-        nus_paths, nus_rgb = load_csv_rgb(REPO_ROOT / f"models/{variant}/nus8/predictions.csv")
-        cms = compute_cms_duv(
-            (nus_paths, nus_rgb),
-            calibrations=cfg_nus["dng_info"],
-            scene_manifest=REPO_ROOT / "configs/nus8_cross_camera_scenes.json",
-        )
-        # Count exact trainable parameters using Config + selected_model or checkpoint tensors
-        from colornet.config import Config
-        from colornet.evaluation import selected_model
+    res_cube = json.loads((REPO_ROOT / "models/picocc/cube_plus/result.json").read_text())
+    res_nus = json.loads((REPO_ROOT / "models/picocc/nus8/result.json").read_text())
+    res_gs = json.loads((REPO_ROOT / "models/picocc/gehler_shi/result.json").read_text())
+    cfg_nus = json.loads((REPO_ROOT / "configs/picocc_nus8.json").read_text())
+    nus_paths, nus_rgb = load_csv_rgb(REPO_ROOT / "models/picocc/nus8/predictions.csv")
+    cms = compute_cms_duv(
+        (nus_paths, nus_rgb),
+        calibrations=cfg_nus["dng_info"],
+        scene_manifest=REPO_ROOT / "configs/nus8_cross_camera_scenes.json",
+    )
+    # Count exact trainable parameters using Config + selected_model
+    from colornet.config import Config
+    from colornet.evaluation import selected_model
 
-        cfg_c = Config.load(REPO_ROOT / f"configs/{variant}_cube_plus.json")
-        _, m, _ = selected_model(cfg_c, REPO_ROOT / f"models/{variant}/cube_plus")
-        params = sum(p.numel() for p in m.parameters())
-        print(
-            f"| `{variant}` | {params:,} | {res_cube['metrics']['mean']:.4f} | "
-            f"{res_nus['metrics']['mean']:.4f} | {res_gs['metrics']['mean']:.4f} | "
-            f"{cms['cms_duv_1e3']:.4f} | {res_cube['tcc']['angular_variance_deg2']['mean']:.4f} | "
-            f"{res_cube['tcc']['temporal_stability_deg']['mean']:.4f} |"
-        )
+    cfg_c = Config.load(REPO_ROOT / "configs/picocc_cube_plus.json")
+    _, m, _ = selected_model(cfg_c, REPO_ROOT / "models/picocc/cube_plus")
+    params = sum(p.numel() for p in m.parameters())
+    print(
+        f"| `PicoCC` | {params:,} | {res_cube['metrics']['mean']:.4f} | "
+        f"{res_nus['metrics']['mean']:.4f} | {res_gs['metrics']['mean']:.4f} | "
+        f"{cms['cms_duv_1e3']:.4f} | {res_cube['tcc']['angular_variance_deg2']['mean']:.4f} | "
+        f"{res_cube['tcc']['temporal_stability_deg']['mean']:.4f} |"
+    )
 
 
 if __name__ == "__main__":
